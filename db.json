@@ -1,0 +1,28 @@
+{
+  "houses": [
+    {
+      "id": "1",
+      "name": "V'nin Apartmanı",
+      "price": "2000$",
+      "subtitle": "Orta halliler için V'nin apartmanı",
+      "duration": "7 gecelik ücret",
+      "images": [
+        "http://localhost:5174/1.png",
+        "http://localhost:5174/2.png",
+        "http://localhost:5174/3.png"
+      ]
+    },
+    {
+      "id": "2",
+      "name": "Takemura'nın Malikanesi",
+      "price": "7500$",
+      "subtitle": "Zengin kesim için Takemura'nın Malikanesi",
+      "duration": "3 aylık ücret",
+      "images": [
+        "http://localhost:5174/4.png",
+        "http://localhost:5174/5.png",
+        "http://localhost:5174/6.png"
+      ]
+    }
+  ]
+}
