@@ -1,43 +1,7 @@
 
-# React + Vite Başlangıç Şablonu
+## Cyberından.com
 
-Bu proje, modern bir React uygulaması başlatmak için temel bir yapı sunar. Vite kullanılarak yapılandırılmıştır ve Tailwind CSS ile birlikte gelir.
-
-## 🚀 Hızlı Başlangıç
-
-Projeyi bilgisayarına klonlamak ve başlatmak için aşağıdaki adımları takip edebilirsin:
-
-```bash
-npx degit ozcanzaferayan/react proje-adi
-cd proje-adi
-npm install
-npm run dev
-```
-
-> Bu komut sayesinde Git geçmişi olmadan yalnızca proje dosyaları indirilir.
-
-## 📁 Klasör Yapısı
-
-```
-proje-adi/
-├── public/
-├── src/
-│   ├── assets/
-│   ├── App.tsx
-│   ├── index.css
-│   ├── main.tsx
-│   └── vite-env.d.ts
-├── .gitignore
-├── eslint.config.js
-├── index.html
-├── package.json
-├── package-lock.json
-├── README.md
-├── tsconfig.json
-├── tsconfig.app.json
-├── tsconfig.node.json
-└── vite.config.ts
-```
+Bu proje, React ve TailwindCSS kullanarak hazırlanmıştır. React-Router ile Routing işlemi yapılmış olup Splide ile Carousel Card oluşturulmuştur.
 
 ## 🛠 Teknolojiler
 
@@ -47,19 +11,17 @@ proje-adi/
 - 🧹 ESLint
 - 🟦 TypeScript
 
-## 🧪 Gereksinimler
 
-- Node.js 18+
-- npm (veya yarn)
+## 📸 Görseller
+<img width="1696" height="1020" alt="image" src="https://github.com/user-attachments/assets/20447107-0991-47db-840b-263c17c355fd" />
+<img width="1688" height="1017" alt="image" src="https://github.com/user-attachments/assets/97160a21-cd79-44da-942e-42d68d9e0598" />
+<img width="1700" height="1019" alt="image" src="https://github.com/user-attachments/assets/64babbf1-5aca-4cb9-a35f-376b9f627aea" />
 
-## 🌐 GitHub
 
-[Proje GitHub Sayfası](https://github.com/ozcanzaferayan/react)
+
 
 ## 📄 Lisans
 
-MIT Lisansı ile lisanslanmıştır. Özgürce kullanabilir, düzenleyebilir ve paylaşabilirsiniz.
-
+MIT Lisansı ile lisanslanmıştır.
 ---
 
-Keyifli kodlamalar! 🎉
